@@ -51,6 +51,10 @@ The script helps system administrators quickly identify drives that are running 
 
 ---
 
+## Screenshot
+
+![Output](Images/output.png)
+
 ## Author
 
 Pramod Kumar
