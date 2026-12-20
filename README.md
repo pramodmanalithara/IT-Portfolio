@@ -1,133 +1,172 @@
-# 👋 Welcome to My IT Infrastructure Portfolio
+# 👋 Welcome to My IT Infrastructure & Operations Portfolio
 
 Hi, I'm **Pramod**.
 
-I am a Senior System Administrator with over 10 years of experience in designing, implementing, and maintaining enterprise IT infrastructure. My expertise includes Windows Server administration, Active Directory, VMware virtualization, Cisco networking, Cisco Unified Communications (CUCM), Fortinet firewalls, Microsoft 365, and IT automation using PowerShell and Python.
+I am an IT Infrastructure and Systems Administration professional with **15+ years of experience** in IT support, systems administration, and enterprise IT operations.
 
-This repository showcases my technical projects, lab environments, automation scripts, documentation, and real-world case studies. My goal is to continuously improve my skills while sharing practical solutions and best practices with the IT community.
+My experience includes managing, maintaining, troubleshooting, and improving enterprise IT environments across Windows Server, Active Directory, VMware, Cisco networking, Cisco Unified Communications Manager (CUCM), Fortinet firewalls, and Microsoft 365.
+
+I also focus on IT automation using PowerShell and Python, infrastructure standardization, IT asset lifecycle management, and improving IT operational efficiency.
+
+This portfolio showcases my practical technical projects, automation scripts, infrastructure documentation, lab environments, and real-world IT case studies. It reflects my hands-on experience, continuous learning, and commitment to sharing practical technical knowledge with the IT community.
 
 ---
 
-## 💼 Core Skills
+## 💼 Core Technical Skills
 
-- Windows Server Administration
-- Active Directory (AD DS)
-- Group Policy (GPO)
-- DNS & DHCP
-- VMware Virtualization
-- Cisco Switching & Routing
-- Cisco Unified Communications Manager (CUCM)
-- Fortinet Firewall Administration
-- Microsoft 365 Administration
-- PowerShell Automation
-- Python for IT Automation
-- Network Troubleshooting
-- Backup & Disaster Recovery
-- IT Infrastructure Management
+- **Windows Infrastructure:** Windows Server, Active Directory (AD DS), Group Policy (GPO), DNS, DHCP, File Services
+- **Virtualization:** VMware vSphere and Virtual Machine Administration
+- **Networking:** Cisco Switching, Routing, VLANs, Inter-VLAN Routing, OSPF, ACLs
+- **Unified Communications:** Cisco CUCM, SIP Trunks, IP Phone Administration
+- **Network Security:** Fortinet Firewall Administration, Firewall Policies, NAT, SSL VPN, IPsec VPN
+- **Microsoft Technologies:** Microsoft 365, Windows Endpoint Administration, Microsoft Entra ID
+- **Automation & Scripting:** PowerShell, Python, IT Operations Automation
+- **IT Operations:** Infrastructure Monitoring, Troubleshooting, Backup & Recovery, IT Asset Management, Hardware Lifecycle Management
+- **Documentation:** Technical Documentation, SOPs, IT Policies, Operational Best Practices
 
 ---
 
 ## 📂 Portfolio Structure
 
-```
-IT-Portfolio
+```text
+IT-Portfolio/
 │
-├── Active-Directory
-├── Windows-Server
-├── VMware
-├── Cisco
-├── CUCM
-├── Fortinet
-├── Microsoft365
-├── PowerShell
-├── Python
-├── Documentation
-├── Case-Studies
-└── Images
+├── Active-Directory/
+├── Windows-Server/
+├── VMware/
+├── Cisco/
+├── CUCM/
+├── Fortinet/
+├── Microsoft365/
+├── PowerShell/
+├── Python/
+├── Documentation/
+├── Case-Studies/
+│   └── IT-Asset-Lifecycle-Management/
+└── Images/
 ```
 
 ---
 
-## 🚀 Featured Projects
+## 🚀 Featured Projects & Case Studies
 
-### 🖥 Windows Server
-- Active Directory Administration
-- DNS & DHCP Configuration
-- Group Policy Management
-- File Server Configuration
+### 1. IT Asset Management & Lifecycle Management
 
-### 🌐 Cisco
-- VLAN Configuration
-- Inter-VLAN Routing
-- OSPF
-- ACL Configuration
-- Switch Configuration Templates
+A practical IT operations case study focused on establishing a structured approach to IT asset registration, inventory tracking, assignment, maintenance, reuse, replacement, and retirement.
 
-### ☎ Cisco CUCM
-- Smart Licensing
-- SIP Trunk Configuration
-- IP Phone Deployment
-- Troubleshooting Guides
+**Project highlights:**
+- Standardized IT asset register and inventory tracking.
+- Asset lifecycle management process and documentation.
+- Asset management Standard Operating Procedure (SOP).
+- Data dictionary defining asset register fields.
+- Lifecycle history and tracking templates.
+- Fictional sample asset records for demonstration.
+- Implementation, validation, and evidence guidelines.
 
-### 🔥 Fortinet
-- Firewall Policy Configuration
-- SSL VPN
-- IPsec VPN
-- NAT Configuration
+**Project deliverables:**
+- Excel-based IT Asset Register template.
+- Blank CSV inventory template.
+- Fictional asset register and lifecycle log.
+- Asset lifecycle process documentation.
+- Asset management SOP.
+- Implementation and validation guidance.
 
-### ⚙ PowerShell Automation
-- Active Directory Reports
-- Disk Space Monitoring
-- Service Monitoring
-- Backup Health Check
-- Server Inventory Scripts
+**Explore the project:** [IT Asset Management & Lifecycle Management](./Case-Studies/IT-Asset-Lifecycle-Management/)
 
-### 🐍 Python Automation
-- Network Utilities
-- IP Scanner
-- CSV Automation
-- Log File Analysis
+*Note: Sample records are fictional and intended for demonstration. Actual organizational information should be sanitized before publishing.*
 
-### 📚 Documentation
-- Standard Operating Procedures (SOPs)
-- Infrastructure Design
-- Disaster Recovery Plans
-- Best Practices
+### 2. Windows Server & Active Directory
 
-### 📖 Case Studies
-Real-world IT projects with:
-- Objectives
-- Environment
-- Challenges
-- Solution
-- Outcome
-- Lessons Learned
+- Active Directory Domain Services administration.
+- User, group, and computer account management.
+- Group Policy design and administration.
+- DNS and DHCP configuration and troubleshooting.
+- File Server and shared-folder permissions.
+- Windows Server troubleshooting and maintenance.
+
+### 3. Cisco Networking
+
+- VLAN configuration and management.
+- Inter-VLAN routing.
+- OSPF routing fundamentals and configuration.
+- Access Control Lists (ACLs).
+- Switch configuration and troubleshooting.
+- Network documentation and configuration templates.
+
+### 4. Cisco Unified Communications
+
+- Cisco CUCM administration.
+- IP phone provisioning and deployment.
+- SIP trunk configuration and troubleshooting.
+- Smart Licensing and license management.
+- Voice infrastructure documentation.
+
+### 5. Fortinet Network Security
+
+- Firewall policy administration.
+- Network Address Translation (NAT).
+- SSL VPN and IPsec VPN.
+- Security policy troubleshooting.
+- Network traffic and application control.
+
+### 6. PowerShell Automation
+
+- Active Directory reporting.
+- Server and endpoint inventory.
+- Disk space monitoring.
+- Windows service monitoring.
+- Backup status and health checks.
+- Routine IT administration automation.
+
+### 7. Python for IT Automation
+
+- Network diagnostic utilities.
+- IP address and network scanning tools.
+- CSV and inventory data processing.
+- Log file analysis.
+- Repetitive IT task automation.
+
+### 8. Infrastructure Documentation
+
+- Standard Operating Procedures (SOPs).
+- IT infrastructure administration guides.
+- Configuration and troubleshooting guides.
+- Backup and disaster recovery documentation.
+- IT operational standards and best practices.
 
 ---
 
-## 🎯 Current Goals
+## 🎯 Current Professional Goals
 
-- Expand my automation skills with PowerShell and Python
-- Build enterprise lab environments
-- Publish practical infrastructure documentation
-- Share real-world troubleshooting experiences
-- Continuously learn modern cloud and infrastructure technologies
+- Develop practical PowerShell and Python automation solutions.
+- Build and document enterprise-style IT lab environments.
+- Improve infrastructure security and operational reliability.
+- Publish reusable technical guides, scripts, and templates.
+- Strengthen knowledge of cloud infrastructure and endpoint management.
+- Progress towards cybersecurity engineering and infrastructure security roles.
 
 ---
 
 ## 📈 Currently Learning
 
-- Python for IT Automation
-- Advanced PowerShell
-- VMware
-- Microsoft Azure
-- Microsoft Intune
-- Git & GitHub Best Practices
+- Advanced PowerShell and Python automation.
+- Microsoft Azure and cloud infrastructure.
+- Microsoft Intune and endpoint management.
+- VMware administration and virtualization.
+- Cybersecurity operations and defensive security.
+- Network security and security architecture.
+- Git and GitHub project management.
 
 ---
 
-## 🤝 Connect With Me
+## 🤝 Connect & Collaborate
 
-I'm always interested in learning, collaborating, and discussing IT infrastructure, automation, and enterprise technologies.
+I enjoy sharing technical knowledge, learning from other IT professionals, and contributing to technology communities.
 
-Thank you for visiting my portfolio
+- **GitHub:** [Explore my projects](https://github.com/pramodmanalithara)
+- **Microsoft Tech Community:** [View my profile](https://techcommunity.microsoft.com/users/pramodpunthala/3795946/badges)
+- **Cisco Community:** [View my profile](https://community.cisco.com/t5/user/viewprofilepage/user-id/2134126)
+
+I'm always open to technical discussions, knowledge sharing, and collaboration around IT infrastructure, systems administration, networking, automation, and cybersecurity.
+
+**Thanks for visiting my portfolio!**
