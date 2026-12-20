@@ -1,0 +1,6 @@
+﻿Asset Tag,Asset Category,Manufacturer,Model,Serial Number,Status,Condition,Assigned To,Department,Location,Purchase Date,Received Date,Warranty End Date,Purchase Reference,Last Verified Date,Notes
+DEMO-LT-001,Laptop,Contoso,Model A14,SYN-LT-0001,Assigned,Good,Alex Morgan,Finance,Demo Office A,2024-02-12,2024-02-20,2027-02-19,DEMO-PO-1001,2026-11-15,Fictional demonstration record
+DEMO-LT-002,Laptop,Fabrikam,Model B15,SYN-LT-0002,In Stock,Good,,IT,Demo Store,2025-04-05,2025-04-12,2028-04-11,DEMO-PO-1002,2026-11-15,Fictional demonstration record
+DEMO-DT-001,Desktop,Contoso,Model D10,SYN-DT-0001,Under Repair,Fair,Jamie Lee,Operations,Demo Office B,2022-08-01,2022-08-10,2025-08-09,DEMO-PO-1003,2026-11-10,Fictional demonstration record
+DEMO-MN-001,Monitor,Northwind,Display 24,SYN-MN-0001,Assigned,Good,Alex Morgan,Finance,Demo Office A,2024-02-12,2024-02-20,2027-02-19,DEMO-PO-1001,2026-11-15,Fictional demonstration record
+DEMO-PR-001,Printer,Contoso,OfficePrint 400,SYN-PR-0001,Retired,Poor,,IT,Demo Store,2019-06-01,2019-06-08,,DEMO-PO-1004,2026-10-01,Retirement approval reference is fictional

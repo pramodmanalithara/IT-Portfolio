@@ -1,0 +1,5 @@
+﻿Event ID,Asset Tag,Event Date,Event Type,Previous Status,New Status,Action / Notes,Ticket or Approval Reference,Recorded By
+DEMO-EVT-001,DEMO-LT-001,2024-02-20,Received,,In Stock,Device received and inspected,DEMO-GR-1001,IT Asset Custodian
+DEMO-EVT-002,DEMO-LT-001,2024-02-22,Assigned,In Stock,Assigned,Issued to fictional custodian,DEMO-HO-1001,IT Asset Custodian
+DEMO-EVT-003,DEMO-DT-001,2026-11-08,Repair,Assigned,Under Repair,Sent for diagnostic assessment,DEMO-TKT-2001,IT Support
+DEMO-EVT-004,DEMO-PR-001,2026-10-01,Retirement,Assigned,Retired,Fictional retirement approval recorded,DEMO-APR-3001,IT Asset Custodian
